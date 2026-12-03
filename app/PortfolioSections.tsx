@@ -167,6 +167,11 @@ const articleCaseStudySeeds = caseStudies.filter(
   (study) => study.id !== "future-case-study",
 );
 
+const featuredCaseStudies = caseStudies.filter(
+  (study) =>
+    study.id !== "credit-king" && study.id !== "future-case-study",
+);
+
 const caseTitleFillColors = [
   "#b88cff",
   "#ffb866",
@@ -1762,7 +1767,7 @@ export function FeaturedCaseStudies({
         ...caseStudy,
         eyebrow: "Principle",
       }))
-    : caseStudies.map((study) => ({
+    : featuredCaseStudies.map((study) => ({
         cardId: study.id,
         displayTitle: undefined,
         eyebrow: study.eyebrowLines.join("\n"),

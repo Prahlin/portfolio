@@ -61,14 +61,6 @@ export const projectLinks: Array<{
     name: "Cinerific",
     tone: "entertainment",
   },
-  {
-    caseStudyId: "credit-king",
-    category: "FINANCE",
-    href: "#credit-king",
-    mobilePlatforms: ["android", "apple"],
-    name: "Credit King",
-    tone: "finance",
-  },
 ];
 
 export function ProjectCtaTextSnippet({

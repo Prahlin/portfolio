@@ -553,22 +553,11 @@ img[data-screenshot-preview],
 }
 
 .hero-copy .hero-prismatic-headline {
-  background-image: linear-gradient(
-    345deg in oklab,
-    #861fdd 0%,
-    #861fdd 40%,
-    #0071f3 58%,
-    #0071f3 68%,
-    #099341 82%,
-    #099341 100%
-  );
-  background-clip: text;
-  color: transparent;
+  color: var(--green);
   display: inline-block;
   max-width: none;
   width: max-content;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  -webkit-text-fill-color: currentColor;
 }
 
 .hero-copy {
@@ -594,7 +583,7 @@ img[data-screenshot-preview],
 }
 
 .hero-eyebrow {
-  color: #e8aa01;
+  color: var(--green);
   font-size: var(--hero-eyebrow-font-size);
   font-weight: 850;
   letter-spacing: 0.02em;
@@ -605,8 +594,8 @@ img[data-screenshot-preview],
 }
 
 .hero-eyebrow-box {
-  background: rgba(255, 209, 2, 0.035);
-  border: 1px solid #cb7d00;
+  background: rgba(67, 255, 146, 0.035);
+  border: 1px solid rgba(67, 255, 146, 0.5);
   border-radius: 2px;
   display: inline-block;
   line-height: 1.12;

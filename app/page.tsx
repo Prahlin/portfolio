@@ -542,11 +542,11 @@ function HeroBridgeQuote({ className }: { className: string }) {
 }
 
 const workstationSpecs = [
-  "MacBook Pro",
-  "16-inch",
-  "2023",
+  "MacBook Pro · 16-inch · 2023",
   "Apple M3 Pro chip",
-  "36GB unified memory · 512GB SSD",
+  "36GB unified memory · 512GB\u00a0SSD",
+  "MacBook Air · 15-inch · 2025",
+  "Apple M4 chip · 16GB unified memory · 256GB\u00a0SSD",
 ];
 
 const worklogItems = [
@@ -572,7 +572,7 @@ const worklogItems = [
     tone: "purple",
     text: (
       <>
-        <strong>Primary Workstation</strong>
+        <strong>Primary Workstations</strong>
         <span className="workspace-device-list">
           {workstationSpecs.map((spec, index) => (
             <span
@@ -584,13 +584,13 @@ const worklogItems = [
           ))}
         </span>
         <span className="workspace-device-secondary-group">
-          <strong>Secondary Peripherals</strong>
+          <strong>Secondary Displays &amp; Peripherals</strong>
           <span className="workspace-device-list">
             <span>UPERFECT 23.8&quot; · 120Hz · 1080p</span>
+            <span>Dell Inspiron 24 · 23.8&quot; · 1080p</span>
             <span className="workspace-device-platform-break">
-              WD My Book · 3TB
+              Plugable Hub · USB-C / USB 3.0 · 60W · 7-Port
             </span>
-            <span>Atolla Hub · 240W · 8-Port</span>
           </span>
         </span>
       </>
@@ -637,7 +637,7 @@ const worklogItems = [
             <span className="workspace-device-platform-break">
               iPad Air 2 · 9.7″ (Standard)
             </span>
-            <span>iPad Air · 13″ (Large)</span>
+            <span>iPad Air (5th generation) · 10.9″ (Standard)</span>
           </span>
         </span>
       </>
@@ -1070,7 +1070,7 @@ export default function Home() {
                 <span className="hero-eyebrow-underline">
                   Deep, Dependable
                 </span>{" "}
-                <span className="hero-eyebrow-box">Back-end</span>
+                <span className="hero-eyebrow-box">Back-End</span>
                 <span className="hero-eyebrow-period">.</span>
               </p>
               <h1>
