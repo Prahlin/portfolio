@@ -67,9 +67,9 @@ const appStoreFacts = [
 const proofStats = [
   {
     label: "Quality GitHub Commits",
-    value: "399",
+    value: "410",
   },
-  { label: "Real-Time Project Worklogs", value: "71" },
+  { label: "Real-Time Project Worklogs", value: "73" },
   { label: "Storefront Releases", value: "2" },
   { label: "Website", value: "1" },
 ];

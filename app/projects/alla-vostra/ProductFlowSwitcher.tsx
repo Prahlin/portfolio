@@ -702,7 +702,7 @@ const productFlowNodes: ProductFlowBox[] = [
   { height: 84, title: "Address", width: 146.4, x: 473.8, y: 1411.1 },
   { height: 84, title: "Date & Time", width: 184.9, x: 705.6, y: 1411.1 },
   { height: 84, title: "Payment", width: 238.9, x: 447.6, y: 1525.6 },
-  { height: 84, title: "Order Confimed", width: 237.7, x: 448.2, y: 1738.7 },
+  { height: 84, title: "Order Confirmed", width: 237.7, x: 448.2, y: 1738.7 },
 ];
 const productFlowConnectors: ProductFlowConnector[] = [
   { d: "M399.3 364.2H486.4" },

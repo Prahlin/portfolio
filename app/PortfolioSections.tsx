@@ -58,8 +58,8 @@ const caseStudies: CaseStudy[] = [
       "and motion foundations for streaming identity.",
     ],
     tags: ["Kotlin", "Compose", "Gradle", "Android", "Figma", "Animation"],
-    stat: "113 commits",
-    worklogStat: "33 worklogs",
+    stat: "116 commits",
+    worklogStat: "34 worklogs",
     screenshots: [
       {
         alt: "Cinerific promo tablet frame",
@@ -90,8 +90,8 @@ const caseStudies: CaseStudy[] = [
       "Google Play",
       "App Store",
     ],
-    stat: "399 commits",
-    worklogStat: "71 worklogs",
+    stat: "410 commits",
+    worklogStat: "73 worklogs",
     screenshots: [
       {
         alt: "Alla Vostra Play Store feature graphic",
@@ -146,8 +146,8 @@ const caseStudies: CaseStudy[] = [
       "custom assets, and static export deployment.",
     ],
     tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Motion", "Lucide"],
-    stat: "219 commits",
-    worklogStat: "64 worklogs",
+    stat: "221 commits",
+    worklogStat: "65 worklogs",
     screenshots: [
       {
         alt: "Prahl.dev portfolio website landscape hero screenshot",

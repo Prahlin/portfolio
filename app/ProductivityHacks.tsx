@@ -48,9 +48,9 @@ const productivityHacks: readonly ProductivityHack[] = [
     gradient: ["#01abfd", "#0071f3", "#024dd0"],
     icon: PanelsTopLeft,
     items: [
-      "Multiple VSCode sessions ensures that multiple projects are worked on in tandem.",
-      "Multiple AI Bots ensure that multiple apps are work on concurrently",
-      "Multiple Monitors eliminates the occurence of workspace clutter.",
+      "Multiple VS Code sessions ensure that multiple projects are worked on in tandem.",
+      "Multiple AI Bots ensure that multiple apps are worked on concurrently",
+      "Multiple Monitors eliminate the occurrence of workspace clutter.",
     ],
     title: "Multi-",
   },
