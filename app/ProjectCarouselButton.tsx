@@ -1000,6 +1000,7 @@ export function ProjectCarouselButton() {
   const [activeIndex, setActiveIndex] = useState(0);
   const projectButtonRef = useRef<HTMLAnchorElement>(null);
   const activeProject = projectLinks[activeIndex];
+  const isActiveProjectLinked = activeProject.caseStudyId !== "cinerific";
 
   const handleArrowClick = (event: MouseEvent<HTMLAnchorElement>) => {
     event.preventDefault();
@@ -1299,12 +1300,18 @@ export function ProjectCarouselButton() {
   return (
     <span className="carousel-button-group">
       <a
-        aria-label={`Open ${activeProject.name} project`}
-        className="button button-primary carousel-button"
-        href={activeProject.href}
+        aria-label={
+          isActiveProjectLinked
+            ? `Open ${activeProject.name} project`
+            : undefined
+        }
+        className={`button button-primary carousel-button${
+          isActiveProjectLinked ? "" : " carousel-button-static"
+        }`}
+        href={isActiveProjectLinked ? activeProject.href : undefined}
         ref={projectButtonRef}
-        rel="noreferrer"
-        target="_blank"
+        rel={isActiveProjectLinked ? "noreferrer" : undefined}
+        target={isActiveProjectLinked ? "_blank" : undefined}
       >
         <span className="carousel-button-window" aria-live="polite">
           <span className="carousel-button-label" key={activeProject.href}>

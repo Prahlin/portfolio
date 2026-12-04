@@ -165,9 +165,9 @@ const proofStats = [
     label: "Full-Stack Mastery",
     value: "3yrs",
   },
-  { label: "Quality GitHub Commits", value: "900" },
-  { label: "Real-Time Project Worklogs", value: "168" },
-  { label: "Shipped Mob/Web Products", value: "8" },
+  { label: "Quality GitHub Commits", value: "933" },
+  { label: "Real-Time Project Worklogs", value: "172" },
+  { label: "Shipped Mob/Web Products", value: "4" },
 ];
 
 const uiUxDecisions: readonly UiUxDecision[] = [
@@ -1028,11 +1028,7 @@ function PhonePreview({
 
 function TabletPreview() {
   return (
-    <a
-      aria-label="Open Cinerific case study"
-      className="tablet-shell tablet-shell-capture tablet-shell-link"
-      href="/projects/cinerific"
-    >
+    <div className="tablet-shell tablet-shell-capture">
       <Image
         alt="Cinerific app preview"
         className="tablet-framed-image"
@@ -1041,7 +1037,7 @@ function TabletPreview() {
         sizes="456px"
         src="/images/cinerific-hero-tablet-tab-s7-uniform.png"
       />
-    </a>
+    </div>
   );
 }
 
@@ -1453,6 +1449,12 @@ export default function Home() {
                                   ]
                                 : point === "Benchmarks"
                                 ? ["Baselines", "Targets", "Success Metrics"]
+                                : point === "BG Research"
+                                ? [
+                                    "Technical Landscape",
+                                    "Market Signals",
+                                    "User Insights",
+                                  ]
                                 : point === "Discuss"
                                 ? ["Vision", "Expectations", "Time Table"]
                                 : point === "Prototype"
@@ -1461,8 +1463,18 @@ export default function Home() {
                                 ? ["Scoping", "Revision", "Log Generation"]
                                 : point === "Build"
                                 ? ["Architecture", "Implementation", "Integration"]
+                                : point === "Testing"
+                                ? ["Device Validation", "Peer Review", "QA Verification"]
+                                : point === "Deployment"
+                                ? ["Infrastructure", "Release Pipeline", "Production"]
+                                : point === "Review"
+                                ? ["Code Review", "Product Review", "Final Audit"]
+                                : point === "Measure"
+                                ? ["Core Metrics", "Performance Trends", "Live Signals"]
                                 : point === "Handoff"
                                 ? ["Documentation", "Knowledge Transfer", "Ownership"]
+                                : point === "Launch"
+                                ? ["Release Ready", "Go Live", "Momentum"]
                                 : point === "Learn"
                                 ? ["Findings", "Adaptation", "Improvements"]
                                 : point === "Upkeep"

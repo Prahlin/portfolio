@@ -864,6 +864,11 @@ h3 {
   width: 100%;
 }
 
+.carousel-button-static {
+  cursor: default;
+  pointer-events: none;
+}
+
 .carousel-button-window {
   align-items: center;
   display: grid;
@@ -5833,6 +5838,7 @@ button.uiux-decision-number:focus-visible {
   color: transparent;
 }
 
+.case-grid-featured > #cinerific,
 .case-grid-featured > #this-portfolio-website {
   opacity: 0.5;
   transition:
@@ -9084,6 +9090,115 @@ section.aboutdev-hero {
 
 .productivity-hacks-head {
   margin-bottom: clamp(30px, 4vw, 52px);
+}
+
+.productivity-hacks-card-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.productivity-hacks-list-card {
+  background:
+    radial-gradient(
+      ellipse 90% 72% at 6% 0%,
+      color-mix(in srgb, var(--hack-color-core) 12%, transparent) 0%,
+      color-mix(in srgb, var(--hack-color-mid) 5%, transparent) 48%,
+      transparent 100%
+    ),
+    linear-gradient(
+      128deg,
+      transparent 20%,
+      color-mix(in srgb, var(--hack-color-edge) 5%, transparent) 46%,
+      color-mix(in srgb, var(--hack-color-core) 9%, transparent) 68%,
+      transparent 100%
+    ),
+    linear-gradient(180deg, rgba(13, 31, 22, 0.88), rgba(5, 13, 9, 0.88));
+  border: 1px solid
+    color-mix(in srgb, var(--hack-color-mid) 25%, var(--line));
+  border-radius: 8px;
+  box-shadow:
+    inset 0 1px 0
+      color-mix(in srgb, var(--hack-color-core) 7%, transparent),
+    inset 0 0 34px
+      color-mix(in srgb, var(--hack-color-edge) 3%, transparent);
+  min-height: 300px;
+  min-width: 0;
+  padding: 24px;
+}
+
+.productivity-hacks-card-heading {
+  align-items: flex-start;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.productivity-hacks-card-heading svg {
+  color: var(--hack-color-core);
+  display: block;
+  height: 30px;
+  width: 30px;
+}
+
+.productivity-hacks-list-card h3 {
+  color: color-mix(in srgb, var(--hack-color-core) 62%, #f4fff7);
+  font-size: 24px;
+  line-height: 1.15;
+  margin: 0 0 18px;
+}
+
+.productivity-hacks-list-card ul {
+  color: #b8c9bf;
+  display: grid;
+  gap: 10px;
+  line-height: 1.55;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.productivity-hacks-list-card li {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding-left: 17px;
+  position: relative;
+}
+
+.productivity-hacks-list-card li::before {
+  background: linear-gradient(
+    135deg,
+    var(--hack-color-core),
+    var(--hack-color-mid)
+  );
+  border-radius: 50%;
+  content: "";
+  height: 6px;
+  left: 0;
+  position: absolute;
+  top: 0.62em;
+  width: 6px;
+}
+
+.productivity-hacks-list-card li strong {
+  color: color-mix(in srgb, var(--hack-color-core) 72%, #f4fff7);
+  font-weight: 800;
+}
+
+@media (max-width: 980px) {
+  .productivity-hacks-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 630px) {
+  .productivity-hacks-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .productivity-hacks-list-card {
+    min-height: 0;
+  }
 }
 
 .productivity-hacks-bench {

@@ -1,5 +1,5 @@
 Portfolio Next.js PROJECT SNAPSHOT
-Generated: Wed Dec  2 22:22:11 EST 2026
+Generated: Fri Dec  4 09:34:31 EST 2026
 Project directory: /Users/prahlin/gh/portfolio
 
 IMPORTANT INSTRUCTIONS FOR CHATGPT & CODEX:
@@ -162,6 +162,7 @@ PROJECT FILE TREE
 /Users/prahlin/gh/portfolio/portfolio_worklog_august4.pdf
 /Users/prahlin/gh/portfolio/portfolio_worklog_august5.pdf
 /Users/prahlin/gh/portfolio/portfolio_worklog_august6.pdf
+/Users/prahlin/gh/portfolio/portfolio_worklog_december2.pdf
 /Users/prahlin/gh/portfolio/portfolio_worklog_july11.pdf
 /Users/prahlin/gh/portfolio/portfolio_worklog_july14.pdf
 /Users/prahlin/gh/portfolio/portfolio_worklog_july15_part1.pdf
@@ -514,138 +515,6 @@ PROJECT FILE TREE
 /Users/prahlin/gh/portfolio/scripts/generate-commit-message.mjs
 /Users/prahlin/gh/portfolio/scripts/generate-workflow-star-masks.mjs
 /Users/prahlin/gh/portfolio/star-rounded-full.png
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/0/8/c/5/5/08c555724bef29f5a63974eaae83d6b06dc19e0dfc5bc15546a9db27
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/0/8/c/5/5/08c555724bef29f5a63974eaae83d6b06dc19e0dfc5bc15546a9db27.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/1/9/0/2/8/19028e5832591afec0b7c70a7c7d6863abaed1b4e626f17458ca5325
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/1/9/0/2/8/19028e5832591afec0b7c70a7c7d6863abaed1b4e626f17458ca5325.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/1/a/6/f/0/1a6f022573e6568e98731539a3f793a5e9252d72276d424b04daf71f
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/1/a/6/f/0/1a6f022573e6568e98731539a3f793a5e9252d72276d424b04daf71f.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/1/b/8/9/1/1b891ba61d4baec679100a1748b3a5c7bc0cf9eab1fb6c2d5a660455
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/1/b/8/9/1/1b891ba61d4baec679100a1748b3a5c7bc0cf9eab1fb6c2d5a660455.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/2/2/d/a/d/22dadd939d8a50858491df4d398e4bb37f97ae66a3068d074c129c83
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/2/2/d/a/d/22dadd939d8a50858491df4d398e4bb37f97ae66a3068d074c129c83.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/2/5/e/7/1/25e7144de97b47bec7f8a1c6b94c07813bf3e6d18e6f3940301a223d
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/2/5/e/7/1/25e7144de97b47bec7f8a1c6b94c07813bf3e6d18e6f3940301a223d.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/2/f/3/9/f/2f39f7ea1418c8d7349ab3e01246219bf01ac27d995a855e7ded9130
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/2/f/3/9/f/2f39f7ea1418c8d7349ab3e01246219bf01ac27d995a855e7ded9130.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/3/2/c/1/4/32c14f59fee4156add8114409d0b02c461203297b017081d6b24548f
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/3/2/c/1/4/32c14f59fee4156add8114409d0b02c461203297b017081d6b24548f.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/3/4/4/6/b/3446b807ba8fd75ad6e213366ba03eeac101957a61c97fb333fb9ea6
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/3/4/4/6/b/3446b807ba8fd75ad6e213366ba03eeac101957a61c97fb333fb9ea6.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/3/6/1/b/f/361bf053ab706a1212f013301d35a0c4b0af9cd8cc559d24c73d6a6f
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/3/6/1/b/f/361bf053ab706a1212f013301d35a0c4b0af9cd8cc559d24c73d6a6f.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/3/c/d/c/e/3cdce4376da2749a09fe10466894567111f589a3f680dfcc76ac2fdc
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/3/c/d/c/e/3cdce4376da2749a09fe10466894567111f589a3f680dfcc76ac2fdc.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/4/e/e/3/1/4ee3138b60ee0c1b5c7c6d39d2830adba9f08a2f0a1a300dfb7d80b0
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/4/e/e/3/1/4ee3138b60ee0c1b5c7c6d39d2830adba9f08a2f0a1a300dfb7d80b0.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/5/4/3/b/e/543be34f9b4a21fe311a27ecd83cda55cb76754396f3e922dec8a86f
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/5/4/3/b/e/543be34f9b4a21fe311a27ecd83cda55cb76754396f3e922dec8a86f.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/5/b/5/7/6/5b576ddc69cb2cda42f61333b85f066e4990a5eab5c96e0670cbb445
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/5/b/5/7/6/5b576ddc69cb2cda42f61333b85f066e4990a5eab5c96e0670cbb445.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/5/b/d/8/9/5bd894eeb3dfe1c8aaee1daecdfb74bbb314293813a730238621f077
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/5/b/d/8/9/5bd894eeb3dfe1c8aaee1daecdfb74bbb314293813a730238621f077.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/7/1/2/6/0/712605de4e2d94db2e7e4d93509f980482ea8b94804b4660ae7c1436
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/7/1/2/6/0/712605de4e2d94db2e7e4d93509f980482ea8b94804b4660ae7c1436.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/7/d/a/e/d/7daed5fb5c99dcc39e47ae62659b199c464e6da4a09fa724864ecee8
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/7/d/a/e/d/7daed5fb5c99dcc39e47ae62659b199c464e6da4a09fa724864ecee8.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/8/5/6/b/3/856b384ad0d31208bb825bf949dde4831f6a693ae72ae84b5b7e1211
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/8/5/6/b/3/856b384ad0d31208bb825bf949dde4831f6a693ae72ae84b5b7e1211.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/8/8/f/b/9/88fb95035d8c3b0a82e946933799a553d49f94ea65f558f282b19ebe
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/8/8/f/b/9/88fb95035d8c3b0a82e946933799a553d49f94ea65f558f282b19ebe.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/8/9/7/a/b/897ab511a4671c6845d4a9d7ea30184e8ab58e8ab932afad1e357861
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/8/9/7/a/b/897ab511a4671c6845d4a9d7ea30184e8ab58e8ab932afad1e357861.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/9/6/e/f/9/96ef951bd6f4d8e979d0ec14cac627b1c1d98ab948c32cefb074cfe8
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/9/6/e/f/9/96ef951bd6f4d8e979d0ec14cac627b1c1d98ab948c32cefb074cfe8.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/a/1/9/5/3/a19537d3cf37c122db841d6fe4cd322bc10d1a558bb00d146b85cb9a
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/a/1/9/5/3/a19537d3cf37c122db841d6fe4cd322bc10d1a558bb00d146b85cb9a.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/a/4/6/b/7/a46b74c1407dd55ebf9eeb7eb2c73000028b7639a6ed9edc7981950c
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/a/4/6/b/7/a46b74c1407dd55ebf9eeb7eb2c73000028b7639a6ed9edc7981950c.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/b/4/d/c/4/b4dc47ae9d349a950bbc69678b6f001f8a20486e60aee5a2e1823fed
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/b/4/d/c/4/b4dc47ae9d349a950bbc69678b6f001f8a20486e60aee5a2e1823fed.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/b/5/8/7/4/b587451c3c4f4888cce48191253a09f6d4aba01e2b83582ced5b64d9
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/b/5/8/7/4/b587451c3c4f4888cce48191253a09f6d4aba01e2b83582ced5b64d9.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/b/8/d/f/2/b8df2f202c760afbbc4107c8f3ab9ad8591f78c1e15759276600d116
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/b/8/d/f/2/b8df2f202c760afbbc4107c8f3ab9ad8591f78c1e15759276600d116.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/c/f/b/2/3/cfb23e0f00065e76e52aad4e954788f18389040ffa82c29a8c8b435d
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/c/f/b/2/3/cfb23e0f00065e76e52aad4e954788f18389040ffa82c29a8c8b435d.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/d/e/9/7/f/de97f454fbdbed901c1401f9f55e98c01d351e8d23b1e2f441ba6f55
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/d/e/9/7/f/de97f454fbdbed901c1401f9f55e98c01d351e8d23b1e2f441ba6f55.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/e/1/e/8/d/e1e8d011fe7544bde6650cf53d5f9ea18ef288203417f36eeea7a5f1
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/e/1/e/8/d/e1e8d011fe7544bde6650cf53d5f9ea18ef288203417f36eeea7a5f1.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/e/2/d/b/1/e2db1ce47f1023e9402a8b37fce8390dde30faa75865b07027fad435
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/e/2/d/b/1/e2db1ce47f1023e9402a8b37fce8390dde30faa75865b07027fad435.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/e/a/f/8/d/eaf8d7f72a69bef5174d907ca46dc67ced19640cf19cab007cdfedd9
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/http-v2/e/a/f/8/d/eaf8d7f72a69bef5174d907ca46dc67ced19640cf19cab007cdfedd9.body
-/Users/prahlin/gh/portfolio/tmp/pdfs/pip-cache/selfcheck/f92d97be2cd9ae56c8dbb898543a40fb40eb5878b39612840086363f
-/Users/prahlin/gh/portfolio/tmp/pdfs/rendered/portfolio_worklog_july11-page1.png
-/Users/prahlin/gh/portfolio/tmp/pdfs/rendered/portfolio_worklog_july31-page1.png
-/Users/prahlin/gh/portfolio/tmp/pdfs/rendered/portfolio_worklog_november10-page1.png
-/Users/prahlin/gh/portfolio/tmp/pdfs/rendered/portfolio_worklog_october22-page1.png
-/Users/prahlin/gh/portfolio/tmp/pdfs/rendered/portfolio_worklog_september29-page1.png
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august10_part1.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august10_part2.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august11.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august12_part1.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august12_part2.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august14.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august16.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august1_part1.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august1_part2.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august1_part3.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august24.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august3.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august4.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august5.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_august6.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july11.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july14.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july15_part1.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july15_part2.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july16.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july19.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july20.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july21.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july22.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july23.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july24.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july25.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july29.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july30.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_july31.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_november1.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_november10.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_november2.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_november3.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_november4.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_november5.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_october1.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_october13.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_october15.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_october15_part2.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_october16.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_october18.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_october2.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_october22.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_october4.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_october5.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_october7.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_october8.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_october9.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september11.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september12_part1.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september12_part2.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september15.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september16_part1.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september21.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september26.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september27.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september28.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september29.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september29_part2.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september7.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september8.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september8_part2.txt
-/Users/prahlin/gh/portfolio/tmp/pdfs/text/portfolio_worklog_september9.txt
 /Users/prahlin/gh/portfolio/tsconfig.json
 
 
@@ -24757,10 +24626,10 @@ main
 Status:
 ## main...origin/main
  M portfolio_PROJECT_SNAPSHOT.txt
-?? tmp/
 
 Recent commits:
-d48c054 (HEAD -> main, origin/main, origin/HEAD) Refined Landing Focus and Workspace Hardware Details
+7c92c16 (HEAD -> main, origin/main, origin/HEAD) Generated the latest customary session pdf worklog for the relevant project, dated December 2nd, 2026.
+d48c054 Refined Landing Focus and Workspace Hardware Details
 51282bd Synced portfolio metrics with GitHub
 adfd84c Generated the latest customary session pdf worklog for the relevant project, dated November 10th, 2026.
 5af68ba Refined Alla Vostra case study navigation and engineering narratives
@@ -24769,7 +24638,6 @@ ed06376 feat: automated branded case study navigation
 865b3dc Stabilized Landing Hero Zoom and Responsive Layout
 fbe9465 Generated the latest customary session pdf worklog for the relevant project, dated November 5, 2026.
 21bc2b3 Polished Project Navigation and Branded Case Study Controls
-f9769f2 Refined Landing Hero-to-Case-Study Transition - Introduced a centered EXPLORE threshold marker with a subtle green delineation line between the hero and main content. - Extended the hero’s black fade into the proof stack and created a gradual green-to-black handoff through the case-study heading. - Replaced the bright Featured Case Studies backdrop with a quieter near-black grid underlay and increased its introductory spacing. - Left-aligned PLATFORM labels with project titles and horizontally centered DEVICE labels beneath them across featured cards.
 
 Remotes:
 origin	https://github.com/Prahlin/portfolio.git (fetch)
@@ -25089,6 +24957,7 @@ portfolio_worklog_august3.pdf | 27877 bytes | modified 2026-08-04 00:32:17
 portfolio_worklog_august4.pdf | 34270 bytes | modified 2026-08-04 23:43:10
 portfolio_worklog_august5.pdf | 35366 bytes | modified 2026-08-06 00:18:13
 portfolio_worklog_august6.pdf | 35142 bytes | modified 2026-08-06 23:19:40
+portfolio_worklog_december2.pdf | 14357 bytes | modified 2026-12-02 22:39:02
 portfolio_worklog_july11.pdf | 23528 bytes | modified 2026-07-12 00:10:01
 portfolio_worklog_july14.pdf | 29767 bytes | modified 2026-07-14 22:44:02
 portfolio_worklog_july15_part1.pdf | 25059 bytes | modified 2026-07-15 18:07:04

@@ -167,10 +167,11 @@ const articleCaseStudySeeds = caseStudies.filter(
   (study) => study.id !== "future-case-study",
 );
 
-const featuredCaseStudies = caseStudies.filter(
-  (study) =>
-    study.id !== "credit-king" && study.id !== "future-case-study",
-);
+const featuredCaseStudies = [
+  "alla-vostra",
+  "cinerific",
+  "this-portfolio-website",
+].flatMap((id) => caseStudies.filter((study) => study.id === id));
 
 const caseTitleFillColors = [
   "#b88cff",
@@ -1569,6 +1570,7 @@ function CaseStudyCard({
   cardId,
   displayTitle,
   eyebrow,
+  isLink,
   restoreOriginalTitleTypography,
   showCardChips,
   showTitleDeviceStack,
@@ -1580,6 +1582,7 @@ function CaseStudyCard({
   cardId: string;
   displayTitle?: string;
   eyebrow: string;
+  isLink: boolean;
   restoreOriginalTitleTypography?: boolean;
   showCardChips: boolean;
   showTitleDeviceStack: boolean;
@@ -1654,7 +1657,7 @@ function CaseStudyCard({
     </>
   );
 
-  if (study.href) {
+  if (study.href && isLink) {
     return (
       <a
         aria-label={`Open ${titleLabel} case study`}
@@ -1797,6 +1800,7 @@ export function FeaturedCaseStudies({
                 cardId={cardId}
                 displayTitle={displayTitle}
                 eyebrow={eyebrow}
+                isLink={articlesMode || study.id !== "cinerific"}
                 key={key}
                 restoreOriginalTitleTypography={!articlesMode}
                 showCardChips={!articlesMode}
