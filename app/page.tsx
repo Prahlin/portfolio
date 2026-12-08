@@ -492,11 +492,7 @@ function ResumeDownloadMark() {
 function ProfileOrbit({ className }: { className: string }) {
   return (
     <div className={`profile-orbit ${className}`}>
-      <a
-        aria-label="Open About Dev page"
-        className="profile-photo-link"
-        href="/aboutdev"
-      >
+      <div className="profile-photo-bubble">
         <Image
           alt="Martin Prahl profile photo"
           src="/images/martin3.jpg"
@@ -505,7 +501,7 @@ function ProfileOrbit({ className }: { className: string }) {
           priority
           className="profile-photo"
         />
-      </a>
+      </div>
       <span>Martin Prahl</span>
     </div>
   );
@@ -1354,10 +1350,6 @@ export default function Home() {
               <p className="aboutdev-eyebrow">The Way I Work</p>
               <h2>My Workflow</h2>
             </div>
-            <p>
-              This page is personal, but it stays practical. Every story beat
-              ties back to a skill, artifact, or production outcome.
-            </p>
           </div>
 
           <div className="aboutdev-timeline">

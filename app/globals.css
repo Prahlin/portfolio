@@ -1408,7 +1408,7 @@ h3 {
     transform-origin: center center;
   }
 
-  .profile-orbit-wide .profile-photo-link {
+  .profile-orbit-wide .profile-photo-bubble {
     anchor-name: --hero-profile-photo-wide;
   }
 
@@ -1453,7 +1453,7 @@ h3 {
     );
   }
 
-  .profile-orbit-compact .profile-photo-link {
+  .profile-orbit-compact .profile-photo-bubble {
     anchor-name: --hero-profile-photo-compact;
   }
 
@@ -1489,29 +1489,22 @@ h3 {
   width: 188px;
 }
 
-.profile-photo-link {
+.profile-photo-bubble {
   border-radius: 999px;
   display: block;
   line-height: 0;
-  outline-offset: 8px;
   transition: transform 180ms ease;
 }
 
-.profile-photo-link:hover,
-.profile-photo-link:focus-visible {
+.profile-photo-bubble:hover {
   transform: translateY(-2px) scale(1.02);
 }
 
-.profile-photo-link:focus-visible {
-  outline: 2px solid var(--green);
-}
-
-.profile-photo-link .profile-photo {
+.profile-photo-bubble .profile-photo {
   transition: border-color 180ms ease, box-shadow 180ms ease;
 }
 
-.profile-photo-link:hover .profile-photo,
-.profile-photo-link:focus-visible .profile-photo {
+.profile-photo-bubble:hover .profile-photo {
   border-color: rgba(198, 255, 217, 0.58);
   box-shadow: 0 0 0 12px rgba(67, 255, 146, 0.08), 0 38px 105px rgba(0, 191, 99, 0.28);
 }
@@ -17319,7 +17312,7 @@ section.project-hero {
     transform: translateY(-39px);
   }
 
-  .profile-orbit-compact .profile-photo-link {
+  .profile-orbit-compact .profile-photo-bubble {
     anchor-name: --hero-profile-photo-compact;
   }
 
