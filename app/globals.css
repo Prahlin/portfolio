@@ -11266,6 +11266,15 @@ section.project-hero {
   transform: translateX(4px);
 }
 
+.project-case-study-nav-link.is-disabled {
+  cursor: default;
+}
+
+.project-case-study-nav-link.is-disabled:hover {
+  color: var(--muted);
+  transform: none;
+}
+
 @media (max-width: 600px) {
   .project-case-study-nav {
     gap: 8px;

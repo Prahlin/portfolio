@@ -36,7 +36,7 @@ export const projectLinks: Array<{
   category: string;
   hasWeb?: boolean;
   hasTablet?: boolean;
-  href: string;
+  href?: string;
   mobilePlatforms: MobilePlatform[];
   name: string;
   nameFontSize?: string;
@@ -56,7 +56,6 @@ export const projectLinks: Array<{
     caseStudyId: "cinerific",
     category: "STREAMING",
     hasTablet: true,
-    href: "/projects/cinerific",
     mobilePlatforms: ["android"],
     name: "Cinerific",
     tone: "entertainment",
@@ -1000,7 +999,7 @@ export function ProjectCarouselButton() {
   const [activeIndex, setActiveIndex] = useState(0);
   const projectButtonRef = useRef<HTMLAnchorElement>(null);
   const activeProject = projectLinks[activeIndex];
-  const isActiveProjectLinked = activeProject.caseStudyId !== "cinerific";
+  const isActiveProjectLinked = Boolean(activeProject.href);
 
   const handleArrowClick = (event: MouseEvent<HTMLAnchorElement>) => {
     event.preventDefault();
@@ -1297,6 +1296,9 @@ export function ProjectCarouselButton() {
     };
   }, []);
 
+  const opensInNewTab =
+    isActiveProjectLinked && activeProject.caseStudyId !== "alla-vostra";
+
   return (
     <span className="carousel-button-group">
       <a
@@ -1310,8 +1312,8 @@ export function ProjectCarouselButton() {
         }`}
         href={isActiveProjectLinked ? activeProject.href : undefined}
         ref={projectButtonRef}
-        rel={isActiveProjectLinked ? "noreferrer" : undefined}
-        target={isActiveProjectLinked ? "_blank" : undefined}
+        rel={opensInNewTab ? "noreferrer" : undefined}
+        target={opensInNewTab ? "_blank" : undefined}
       >
         <span className="carousel-button-window" aria-live="polite">
           <span className="carousel-button-label" key={activeProject.href}>

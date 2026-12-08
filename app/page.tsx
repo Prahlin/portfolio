@@ -179,7 +179,6 @@ const uiUxDecisions: readonly UiUxDecision[] = [
           "Wow-inducing\nimpressions before\nnavigation even begins.",
         deviceVariant: "tablet",
         headline: "Sleek.\nPolished.\nNEVER\nLast-Year's\nLook.",
-        projectHref: "/projects/cinerific",
         projectLabel: "CINERIFIC",
         screenshotAlt: "Cinerific app landscape tablet preview",
         screenshotSrc: "/images/cinerific-hero-tablet-tab-s7-uniform.png",
@@ -204,7 +203,6 @@ const uiUxDecisions: readonly UiUxDecision[] = [
       [426, 165],
       [452, 165],
     ],
-    projectHref: "/projects/cinerific",
     projectLabel: "CINERIFIC",
     screenshotAlt: "Cinerific app landscape tablet preview",
     screenshotSrc: "/images/cinerific-hero-tablet-tab-s7-uniform.png",
@@ -1156,14 +1154,13 @@ export default function Home() {
                   <a
                     aria-label="Resume"
                     className="button button-secondary hero-social-button resume-button"
-                    href="https://www.instagram.com/"
-                    rel="noreferrer"
+                    download="Martin-Prahl-Resume.pdf"
+                    href="/documents/martin-prahl-resume.pdf"
                     style={{
                       background: resumeButtonColor,
                       borderColor: resumeButtonColor,
                       color: "#fff",
                     }}
-                    target="_blank"
                   >
                     <ResumeDownloadMark />
                     <Image

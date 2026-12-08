@@ -37,6 +37,9 @@ blob-report/
 dist/
 build/
 
+# Temporary PDF processing files
+/tmp/
+
 # OS/editor files
 .DS_Store
 .DS_store

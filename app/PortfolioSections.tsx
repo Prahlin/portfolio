@@ -50,7 +50,6 @@ const caseStudies: CaseStudy[] = [
     title: "Cinerific",
     tone: "purple",
     eyebrowLines: ["Native Android", "Entertainment", "Flow"],
-    href: "/projects/cinerific",
     descriptionLines: [
       "Cinerific is a Kotlin and Jetpack Compose",
       "entertainment prototype, turning Figma concepts into",
