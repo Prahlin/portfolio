@@ -120,18 +120,18 @@ const caseStudies: CaseStudy[] = [
   },
   {
     id: "future-case-study",
-    title: "In Progress",
+    title: "Dev Workstation",
     tone: "yellow",
-    eyebrowLines: ["Project", "Placeholder", "Coming Soon"],
+    eyebrowLines: ["Developer", "Workstation", "Coming Soon"],
     descriptionLines: [
-      "A fifth case study is currently taking shape,",
-      "with this space reserved for the product story,",
-      "implementation details, measurable outcomes,",
-      "and polished visual documentation to come.",
+      "A Dev Workstation case study is taking shape,",
+      "covering the hardware, software, automation,",
+      "and multi-device QA systems that keep product work",
+      "organized, repeatable, and release-ready.",
     ],
-    tags: ["Placeholder", "Product", "Design", "Development", "Testing", "Launch"],
-    stat: "TBD commits",
-    worklogStat: "TBD worklogs",
+    tags: ["macOS", "Hardware", "Tooling", "Automation", "QA", "Workflow"],
+    stat: "Coming soon",
+    worklogStat: "In progress",
     screenshots: [],
   },
   {
@@ -162,6 +162,13 @@ const caseStudies: CaseStudy[] = [
     ],
   },
 ];
+
+const featuredCaseStudies = [
+  "alla-vostra",
+  "future-case-study",
+  "this-portfolio-website",
+  "cinerific",
+].flatMap((id) => caseStudies.filter((study) => study.id === id));
 
 const articleCaseStudySeeds = caseStudies.filter(
   (study) => study.id !== "future-case-study",
@@ -1762,7 +1769,7 @@ export function FeaturedCaseStudies({
         ...caseStudy,
         eyebrow: "Principle",
       }))
-    : caseStudies.map((study) => ({
+    : featuredCaseStudies.map((study) => ({
         cardId: study.id,
         displayTitle: undefined,
         eyebrow: study.eyebrowLines.join("\n"),

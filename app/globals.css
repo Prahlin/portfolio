@@ -5844,7 +5844,7 @@ button.uiux-decision-number:focus-visible {
   color: transparent;
 }
 
-.case-grid-featured > #this-portfolio-website {
+.case-grid-featured > #cinerific {
   opacity: 0.5;
   transition:
     border-color 160ms ease,
@@ -5856,7 +5856,6 @@ button.uiux-decision-number:focus-visible {
 .case-grid-featured > #this-portfolio-website:hover {
   border-color: rgba(198, 255, 217, 0.36);
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
-  opacity: 1;
   transform: translateY(-2px);
 }
 
