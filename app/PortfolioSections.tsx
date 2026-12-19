@@ -50,7 +50,6 @@ const caseStudies: CaseStudy[] = [
     title: "Cinerific",
     tone: "purple",
     eyebrowLines: ["Native Android", "Entertainment", "Flow"],
-    href: "/projects/cinerific",
     descriptionLines: [
       "Cinerific is a Kotlin and Jetpack Compose",
       "entertainment prototype, turning Figma concepts into",
@@ -58,8 +57,8 @@ const caseStudies: CaseStudy[] = [
       "and motion foundations for streaming identity.",
     ],
     tags: ["Kotlin", "Compose", "Gradle", "Android", "Figma", "Animation"],
-    stat: "113 commits",
-    worklogStat: "33 worklogs",
+    stat: "116 commits",
+    worklogStat: "34 worklogs",
     screenshots: [
       {
         alt: "Cinerific promo tablet frame",
@@ -90,8 +89,8 @@ const caseStudies: CaseStudy[] = [
       "Google Play",
       "App Store",
     ],
-    stat: "399 commits",
-    worklogStat: "71 worklogs",
+    stat: "410 commits",
+    worklogStat: "73 worklogs",
     screenshots: [
       {
         alt: "Alla Vostra Play Store feature graphic",
@@ -146,8 +145,8 @@ const caseStudies: CaseStudy[] = [
       "custom assets, and static export deployment.",
     ],
     tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Motion", "Lucide"],
-    stat: "219 commits",
-    worklogStat: "64 worklogs",
+    stat: "221 commits",
+    worklogStat: "65 worklogs",
     screenshots: [
       {
         alt: "Prahl.dev portfolio website landscape hero screenshot",
@@ -163,16 +162,16 @@ const caseStudies: CaseStudy[] = [
   },
 ];
 
+const articleCaseStudySeeds = caseStudies.filter(
+  (study) => study.id !== "future-case-study",
+);
+
 const featuredCaseStudies = [
   "alla-vostra",
   "future-case-study",
   "this-portfolio-website",
   "cinerific",
 ].flatMap((id) => caseStudies.filter((study) => study.id === id));
-
-const articleCaseStudySeeds = caseStudies.filter(
-  (study) => study.id !== "future-case-study",
-);
 
 const caseTitleFillColors = [
   "#b88cff",
@@ -1571,6 +1570,7 @@ function CaseStudyCard({
   cardId,
   displayTitle,
   eyebrow,
+  isLink,
   restoreOriginalTitleTypography,
   showCardChips,
   showTitleDeviceStack,
@@ -1582,6 +1582,7 @@ function CaseStudyCard({
   cardId: string;
   displayTitle?: string;
   eyebrow: string;
+  isLink: boolean;
   restoreOriginalTitleTypography?: boolean;
   showCardChips: boolean;
   showTitleDeviceStack: boolean;
@@ -1656,7 +1657,7 @@ function CaseStudyCard({
     </>
   );
 
-  if (study.href) {
+  if (study.href && isLink) {
     return (
       <a
         aria-label={`Open ${titleLabel} case study`}
@@ -1799,6 +1800,7 @@ export function FeaturedCaseStudies({
                 cardId={cardId}
                 displayTitle={displayTitle}
                 eyebrow={eyebrow}
+                isLink={articlesMode || study.id !== "cinerific"}
                 key={key}
                 restoreOriginalTitleTypography={!articlesMode}
                 showCardChips={!articlesMode}

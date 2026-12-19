@@ -1286,16 +1286,25 @@ function UiUxCompactDecisionColumn({
             key={`${decision.number}-${activeDetail}`}
           >
             <div className="uiux-device-frame-stack">
-              {activeProjectHref && activeProjectLabel ? (
+              {activeProjectLabel ? (
                 <p className="uiux-device-project-label">
                   <span>PROJECT:</span>
-                  <Link
-                    aria-label={`View the ${activeProjectLabel} project page`}
-                    className="uiux-device-project-link"
-                    href={activeProjectHref}
-                  >
-                    {activeProjectLabel}
-                  </Link>
+                  {activeProjectHref ? (
+                    <Link
+                      aria-label={`View the ${activeProjectLabel} project page`}
+                      className="uiux-device-project-link"
+                      href={activeProjectHref}
+                    >
+                      {activeProjectLabel}
+                    </Link>
+                  ) : (
+                    <span
+                      aria-disabled="true"
+                      className="uiux-device-project-link"
+                    >
+                      {activeProjectLabel}
+                    </span>
+                  )}
                 </p>
               ) : null}
               <UiUxDeviceFrame
@@ -2464,16 +2473,25 @@ export function UiUxDecisionShowcase({
                       />
                     ) : null}
                     <div className="uiux-device-frame-stack">
-                      {focusedProjectHref && focusedProjectLabel ? (
+                      {focusedProjectLabel ? (
                         <p className="uiux-device-project-label">
                           <span>PROJECT:</span>
-                          <Link
-                            aria-label={`View the ${focusedProjectLabel} project page`}
-                            className="uiux-device-project-link"
-                            href={focusedProjectHref}
-                          >
-                            {focusedProjectLabel}
-                          </Link>
+                          {focusedProjectHref ? (
+                            <Link
+                              aria-label={`View the ${focusedProjectLabel} project page`}
+                              className="uiux-device-project-link"
+                              href={focusedProjectHref}
+                            >
+                              {focusedProjectLabel}
+                            </Link>
+                          ) : (
+                            <span
+                              aria-disabled="true"
+                              className="uiux-device-project-link"
+                            >
+                              {focusedProjectLabel}
+                            </span>
+                          )}
                         </p>
                       ) : null}
                       <UiUxDeviceFrame

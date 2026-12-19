@@ -165,9 +165,9 @@ const proofStats = [
     label: "Full-Stack Mastery",
     value: "3yrs",
   },
-  { label: "Quality GitHub Commits", value: "900" },
-  { label: "Real-Time Project Worklogs", value: "168" },
-  { label: "Shipped Mob/Web Products", value: "8" },
+  { label: "Quality GitHub Commits", value: "933" },
+  { label: "Real-Time Project Worklogs", value: "172" },
+  { label: "Shipped Mob/Web Products", value: "4" },
 ];
 
 const uiUxDecisions: readonly UiUxDecision[] = [
@@ -179,7 +179,6 @@ const uiUxDecisions: readonly UiUxDecision[] = [
           "Wow-inducing\nimpressions before\nnavigation even begins.",
         deviceVariant: "tablet",
         headline: "Sleek.\nPolished.\nNEVER\nLast-Year's\nLook.",
-        projectHref: "/projects/cinerific",
         projectLabel: "CINERIFIC",
         screenshotAlt: "Cinerific app landscape tablet preview",
         screenshotSrc: "/images/cinerific-hero-tablet-tab-s7-uniform.png",
@@ -204,7 +203,6 @@ const uiUxDecisions: readonly UiUxDecision[] = [
       [426, 165],
       [452, 165],
     ],
-    projectHref: "/projects/cinerific",
     projectLabel: "CINERIFIC",
     screenshotAlt: "Cinerific app landscape tablet preview",
     screenshotSrc: "/images/cinerific-hero-tablet-tab-s7-uniform.png",
@@ -494,11 +492,7 @@ function ResumeDownloadMark() {
 function ProfileOrbit({ className }: { className: string }) {
   return (
     <div className={`profile-orbit ${className}`}>
-      <a
-        aria-label="Open About Dev page"
-        className="profile-photo-link"
-        href="/aboutdev"
-      >
+      <div className="profile-photo-bubble">
         <Image
           alt="Martin Prahl profile photo"
           src="/images/martin3.jpg"
@@ -507,7 +501,7 @@ function ProfileOrbit({ className }: { className: string }) {
           priority
           className="profile-photo"
         />
-      </a>
+      </div>
       <span>Martin Prahl</span>
     </div>
   );
@@ -542,11 +536,11 @@ function HeroBridgeQuote({ className }: { className: string }) {
 }
 
 const workstationSpecs = [
-  "MacBook Pro",
-  "16-inch",
-  "2023",
+  "MacBook Pro · 16-inch · 2023",
   "Apple M3 Pro chip",
-  "36GB unified memory · 512GB SSD",
+  "36GB unified memory · 512GB\u00a0SSD",
+  "MacBook Air · 15-inch · 2025",
+  "Apple M4 chip · 16GB unified memory · 256GB\u00a0SSD",
 ];
 
 const worklogItems = [
@@ -572,7 +566,7 @@ const worklogItems = [
     tone: "purple",
     text: (
       <>
-        <strong>Primary Workstation</strong>
+        <strong>Primary Workstations</strong>
         <span className="workspace-device-list">
           {workstationSpecs.map((spec, index) => (
             <span
@@ -584,13 +578,13 @@ const worklogItems = [
           ))}
         </span>
         <span className="workspace-device-secondary-group">
-          <strong>Secondary Peripherals</strong>
+          <strong>Secondary Displays &amp; Peripherals</strong>
           <span className="workspace-device-list">
             <span>UPERFECT 23.8&quot; · 120Hz · 1080p</span>
+            <span>Dell Inspiron 24 · 23.8&quot; · 1080p</span>
             <span className="workspace-device-platform-break">
-              WD My Book · 3TB
+              Plugable Hub · USB-C / USB 3.0 · 60W · 7-Port
             </span>
-            <span>Atolla Hub · 240W · 8-Port</span>
           </span>
         </span>
       </>
@@ -637,7 +631,7 @@ const worklogItems = [
             <span className="workspace-device-platform-break">
               iPad Air 2 · 9.7″ (Standard)
             </span>
-            <span>iPad Air · 13″ (Large)</span>
+            <span>iPad Air (5th generation) · 10.9″ (Standard)</span>
           </span>
         </span>
       </>
@@ -1028,11 +1022,7 @@ function PhonePreview({
 
 function TabletPreview() {
   return (
-    <a
-      aria-label="Open Cinerific case study"
-      className="tablet-shell tablet-shell-capture tablet-shell-link"
-      href="/projects/cinerific"
-    >
+    <div className="tablet-shell tablet-shell-capture">
       <Image
         alt="Cinerific app preview"
         className="tablet-framed-image"
@@ -1041,7 +1031,7 @@ function TabletPreview() {
         sizes="456px"
         src="/images/cinerific-hero-tablet-tab-s7-uniform.png"
       />
-    </a>
+    </div>
   );
 }
 
@@ -1070,7 +1060,7 @@ export default function Home() {
                 <span className="hero-eyebrow-underline">
                   Deep, Dependable
                 </span>{" "}
-                <span className="hero-eyebrow-box">Back-end</span>
+                <span className="hero-eyebrow-box">Back-End</span>
                 <span className="hero-eyebrow-period">.</span>
               </p>
               <h1>
@@ -1160,14 +1150,13 @@ export default function Home() {
                   <a
                     aria-label="Resume"
                     className="button button-secondary hero-social-button resume-button"
-                    href="https://www.instagram.com/"
-                    rel="noreferrer"
+                    download="Martin-Prahl-Resume.pdf"
+                    href="/documents/martin-prahl-resume.pdf"
                     style={{
                       background: resumeButtonColor,
                       borderColor: resumeButtonColor,
                       color: "#fff",
                     }}
-                    target="_blank"
                   >
                     <ResumeDownloadMark />
                     <Image
@@ -1361,10 +1350,6 @@ export default function Home() {
               <p className="aboutdev-eyebrow">The Way I Work</p>
               <h2>My Workflow</h2>
             </div>
-            <p>
-              This page is personal, but it stays practical. Every story beat
-              ties back to a skill, artifact, or production outcome.
-            </p>
           </div>
 
           <div className="aboutdev-timeline">
@@ -1453,6 +1438,12 @@ export default function Home() {
                                   ]
                                 : point === "Benchmarks"
                                 ? ["Baselines", "Targets", "Success Metrics"]
+                                : point === "BG Research"
+                                ? [
+                                    "Technical Landscape",
+                                    "Market Signals",
+                                    "User Insights",
+                                  ]
                                 : point === "Discuss"
                                 ? ["Vision", "Expectations", "Time Table"]
                                 : point === "Prototype"
@@ -1461,8 +1452,18 @@ export default function Home() {
                                 ? ["Scoping", "Revision", "Log Generation"]
                                 : point === "Build"
                                 ? ["Architecture", "Implementation", "Integration"]
+                                : point === "Testing"
+                                ? ["Device Validation", "Peer Review", "QA Verification"]
+                                : point === "Deployment"
+                                ? ["Infrastructure", "Release Pipeline", "Production"]
+                                : point === "Review"
+                                ? ["Code Review", "Product Review", "Final Audit"]
+                                : point === "Measure"
+                                ? ["Core Metrics", "Performance Trends", "Live Signals"]
                                 : point === "Handoff"
                                 ? ["Documentation", "Knowledge Transfer", "Ownership"]
+                                : point === "Launch"
+                                ? ["Release Ready", "Go Live", "Momentum"]
                                 : point === "Learn"
                                 ? ["Findings", "Adaptation", "Improvements"]
                                 : point === "Upkeep"
