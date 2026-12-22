@@ -35,11 +35,11 @@ type CaseStudy = {
   href?: string;
   id: string;
   screenshots: CaseScreenshot[];
-  stat: string;
+  stat?: string;
   tags: string[];
   title: string;
   tone: CaseStudyTone;
-  worklogStat: string;
+  worklogStat?: string;
 };
 
 const defaultNavRowSplitIndex = 3;
@@ -103,34 +103,16 @@ const caseStudies: CaseStudy[] = [
   },
   {
     id: "credit-king",
-    title: "Credit King",
+    title: "CreditKing",
     tone: "blue",
-    eyebrowLines: ["Native Finance", "Credit Flow", "System"],
+    eyebrowLines: ["Mobile UI/UX", "Personal Finance", "Design Concept"],
     descriptionLines: [
-      "Credit King is a React Native finance",
-      "UI system shaped around dashboard clarity,",
-      "Expo Router navigation, TypeScript structure, SVG",
-      "assets, animation, and Figma translation workflows.",
+      "CreditKing is a mobile UI/UX concept for personal",
+      "finance. Its dashboard brings together credit scores,",
+      "spending, and sample card and loan offers. An animated",
+      "sign-in introduces the experience.",
     ],
-    tags: ["React Native", "Expo Router", "TypeScript", "SVG", "Animation", "Figma"],
-    stat: "82 commits",
-    worklogStat: "0 worklogs",
-    screenshots: [],
-  },
-  {
-    id: "future-case-study",
-    title: "Dev Workstation",
-    tone: "yellow",
-    eyebrowLines: ["Developer", "Workstation", "Coming Soon"],
-    descriptionLines: [
-      "A Dev Workstation case study is taking shape,",
-      "covering the hardware, software, automation,",
-      "and multi-device QA systems that keep product work",
-      "organized, repeatable, and release-ready.",
-    ],
-    tags: ["macOS", "Hardware", "Tooling", "Automation", "QA", "Workflow"],
-    stat: "Coming soon",
-    worklogStat: "In progress",
+    tags: ["Figma", "Prototyping", "Dashboard Design", "Motion Design"],
     screenshots: [],
   },
   {
@@ -162,14 +144,10 @@ const caseStudies: CaseStudy[] = [
   },
 ];
 
-const articleCaseStudySeeds = caseStudies.filter(
-  (study) => study.id !== "future-case-study",
-);
-
 const featuredCaseStudies = [
   "alla-vostra",
-  "future-case-study",
   "this-portfolio-website",
+  "credit-king",
   "cinerific",
 ].flatMap((id) => caseStudies.filter((study) => study.id === id));
 
@@ -204,17 +182,17 @@ const caseTitleDisplayNames = [
 ];
 
 const repeatedCaseStudies = Array.from({ length: 3 }, (_, setIndex) =>
-  articleCaseStudySeeds.map((study, studyIndex) => ({
+  caseStudies.map((study, studyIndex) => ({
     cardId: setIndex === 0 ? study.id : `${study.id}-${setIndex + 1}`,
     displayTitle:
       caseTitleDisplayNames[
-        setIndex * articleCaseStudySeeds.length + studyIndex
+        setIndex * caseStudies.length + studyIndex
       ],
     key: `${study.id}-${setIndex}`,
     study,
     titleColor:
       caseTitleFillColors[
-        (setIndex * articleCaseStudySeeds.length + studyIndex) %
+        (setIndex * caseStudies.length + studyIndex) %
           caseTitleFillColors.length
       ],
     })),
@@ -1125,15 +1103,9 @@ const caseTitleVariants: Record<
   },
   "credit-king": {
     color: "#6fa4ff",
+    deviceLabels: ["PHONE"],
     fontSize: "31.76px",
     mobilePlatforms: ["android", "apple"],
-  },
-  "future-case-study": {
-    color: "#ffd102",
-    deviceLabels: ["TBD"],
-    fontSize: "31.76px",
-    mobilePlatforms: [],
-    platformLabels: ["TBD"],
   },
 };
 
@@ -1601,7 +1573,7 @@ function CaseStudyCard({
     <>
       <div className="case-topline">
         <CaseEyebrow label={eyebrow} />
-        {showCardChips ? (
+        {showCardChips && study.stat && study.worklogStat ? (
           <div className="case-stat-stack">
             <strong>{study.stat}</strong>
             <span className="case-worklog-stat">{study.worklogStat}</span>

@@ -5811,8 +5811,18 @@ button.uiux-decision-number:focus-visible {
 }
 
 .case-grid-featured > .case-card .case-eyebrow {
+  grid-column: 1 / 3;
   line-height: 1.56;
-  white-space: pre;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding-inline-end: 8px;
+  white-space: pre-line;
+  width: fit-content;
+}
+
+.case-grid-featured > .case-card .case-eyebrow:only-child {
+  grid-column-end: -1;
+  padding-inline-end: 0;
 }
 
 .case-grid-featured > .case-card .case-eyebrow,
@@ -5831,6 +5841,7 @@ button.uiux-decision-number:focus-visible {
   color: transparent;
 }
 
+.case-grid-featured > #credit-king,
 .case-grid-featured > #cinerific {
   opacity: 0.5;
   transition:
@@ -5840,6 +5851,7 @@ button.uiux-decision-number:focus-visible {
     transform 160ms ease;
 }
 
+.case-grid-featured > #alla-vostra:hover,
 .case-grid-featured > #this-portfolio-website:hover {
   border-color: rgba(198, 255, 217, 0.36);
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
