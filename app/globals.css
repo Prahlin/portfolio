@@ -1879,6 +1879,20 @@ h3 {
   object-position: center;
 }
 
+/* Reuse the phone bezel without the camera island over CreditKing's status bar. */
+.phone-shell-finance.phone-shell-capture {
+  background: url("/images/alla-vostra-hero-startup-framed-no-island.png")
+    center / 100% 100% no-repeat;
+  filter: drop-shadow(0 28px 42px rgba(0, 0, 0, 0.48));
+}
+
+.phone-shell-finance .phone-framed-image {
+  clip-path: inset(1.7% 4.1% round 12% / 5.8%);
+  filter: none;
+  object-fit: fill;
+  padding: 3.56% 4.1%;
+}
+
 .phone-status {
   align-items: center;
   color: var(--mint);
@@ -7329,7 +7343,15 @@ section.aboutdev-hero {
   position: relative;
 }
 
+/* Ease pointer changes while scroll visibility tracks the viewport directly. */
+@property --workflow-hover {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 0;
+}
+
 .aboutdev-timeline-item--without-proof {
+  --workflow-visibility: max(var(--workflow-scroll, 0), var(--workflow-hover, 0));
   --workflow-active-border-a-color: var(--workflow-stack-border-color);
   --workflow-active-border-a-position: calc(33.333333% + 0.333333px);
   --workflow-active-border-b-color: var(--workflow-stack-border-color);
@@ -7341,14 +7363,18 @@ section.aboutdev-hero {
     var(--text) 28%,
     transparent
   );
-  --workflow-rail-color: var(--workflow-rail-inactive-color);
+  --workflow-rail-color: color-mix(
+    in srgb,
+    var(--workflow-rail-inactive-color) calc(100% - 61.5% * var(--workflow-visibility)),
+    transparent
+  );
   --workflow-card-accent-core: var(--workflow-image-gradient-core);
   --workflow-card-accent-edge: var(--workflow-image-gradient-edge);
   --workflow-card-accent-mid: var(--workflow-image-gradient-mid);
-  --workflow-panel-sheen-core: 14%;
-  --workflow-panel-sheen-edge: 7%;
-  --workflow-panel-sheen-mid: 7%;
-  --workflow-panel-sheen-shadow: 6%;
+  --workflow-panel-sheen-core: calc(14% - 4% * var(--workflow-visibility));
+  --workflow-panel-sheen-edge: calc(7% - 2% * var(--workflow-visibility));
+  --workflow-panel-sheen-mid: var(--workflow-panel-sheen-edge);
+  --workflow-panel-sheen-shadow: calc(6% - 2% * var(--workflow-visibility));
   --workflow-stack-border-foundation: var(--line);
   --workflow-stack-border-color: color-mix(
     in srgb,
@@ -7383,19 +7409,30 @@ section.aboutdev-hero {
     inset 0 0 32px
       color-mix(
         in srgb,
-        var(--workflow-card-accent-edge) 2%,
+        var(--workflow-card-accent-edge) calc(2% + 5% * var(--workflow-visibility)),
         transparent
-      );
+      ),
+    0 0 0 1px
+      color-mix(
+        in srgb,
+        var(--workflow-card-accent-core) calc(20% * var(--workflow-visibility)),
+        transparent
+      ),
+    0 20px 64px
+      color-mix(
+        in srgb,
+        var(--workflow-card-accent-mid) calc(14% * var(--workflow-visibility)),
+        transparent
+      ),
+    0 24px 60px rgb(0 0 0 / calc(0.34 * var(--workflow-visibility)));
   cursor: pointer;
-  filter: brightness(0.82) saturate(0.7);
+  filter:
+    brightness(calc(0.82 + 0.18 * var(--workflow-visibility)))
+    saturate(calc(0.7 + 0.3 * var(--workflow-visibility)));
   grid-template-columns: 70px minmax(0, 1fr);
-  opacity: 0.47;
-  transition:
-    border-color 160ms ease,
-    box-shadow 160ms ease,
-    filter 160ms ease,
-    opacity 160ms ease,
-    transform 160ms ease;
+  opacity: calc(0.47 + 0.53 * var(--workflow-visibility));
+  transform: translateY(calc(-2px * var(--workflow-visibility)));
+  transition: --workflow-hover 160ms ease-out;
 }
 
 .aboutdev-timeline-item--without-proof::after {
@@ -7471,51 +7508,8 @@ section.aboutdev-hero {
   z-index: 0;
 }
 
-.aboutdev-timeline-item--without-proof.is-workflow-focused::after {
-  opacity: 1;
-}
-
 .aboutdev-timeline-item--without-proof .aboutdev-timeline-copy {
   z-index: 1;
-}
-
-.aboutdev-timeline-item--without-proof.is-workflow-focused {
-  --workflow-panel-sheen-core: 10%;
-  --workflow-panel-sheen-edge: 5%;
-  --workflow-panel-sheen-mid: 5%;
-  --workflow-panel-sheen-shadow: 4%;
-  --workflow-rail-color: color-mix(
-    in srgb,
-    var(--workflow-rail-inactive-color) 38.5%,
-    transparent
-  );
-  --workflow-tab-sheen-core: 7%;
-  --workflow-tab-sheen-edge: 3%;
-  --workflow-tab-sheen-mid: 3%;
-  border-color: var(--workflow-stack-border-color);
-  box-shadow:
-    inset 0 0 32px
-      color-mix(
-        in srgb,
-        var(--workflow-card-accent-edge) 7%,
-        transparent
-      ),
-    0 0 0 1px
-      color-mix(
-        in srgb,
-        var(--workflow-card-accent-core) 20%,
-        transparent
-      ),
-    0 20px 64px
-      color-mix(
-        in srgb,
-        var(--workflow-card-accent-mid) 14%,
-        transparent
-      ),
-    0 24px 60px rgba(0, 0, 0, 0.34);
-  filter: brightness(1) saturate(1);
-  opacity: 1;
-  transform: translateY(-2px);
 }
 
 .aboutdev-timeline-item:nth-child(-n + 5) {
@@ -7706,16 +7700,10 @@ section.aboutdev-hero {
   -webkit-text-stroke: 2px #000;
   color: var(--workflow-tab-title-color);
   display: inline-block;
-  opacity: 0.45;
+  opacity: calc(0.45 + 0.55 * var(--workflow-visibility));
   paint-order: stroke fill;
   position: relative;
   text-transform: uppercase;
-  transition: opacity 160ms ease;
-}
-
-.aboutdev-timeline-item--without-proof.is-workflow-focused
-  .aboutdev-timeline-title {
-  opacity: 1;
 }
 
 .aboutdev-timeline-item:nth-child(-n + 5) .aboutdev-timeline-title::after {
@@ -7797,13 +7785,11 @@ section.aboutdev-hero {
 }
 
 .aboutdev-timeline-item--without-proof .aboutdev-timeline-index {
-  color: color-mix(in srgb, var(--text) 45%, transparent);
-  transition: color 160ms ease;
-}
-
-.aboutdev-timeline-item--without-proof.is-workflow-focused
-  .aboutdev-timeline-index {
-  color: var(--text);
+  color: color-mix(
+    in srgb,
+    var(--text) calc(45% + 55% * var(--workflow-visibility)),
+    transparent
+  );
 }
 
 .aboutdev-timeline-index::after {
@@ -8352,11 +8338,10 @@ section.aboutdev-hero {
 
 .aboutdev-workflow-point-label {
   font-size: 20px;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: normal;
   line-height: 1.2;
   text-transform: none;
-  transition: font-weight 160ms ease;
 }
 
 .aboutdev-timeline-item--without-proof .aboutdev-timeline-points {
@@ -8379,17 +8364,12 @@ section.aboutdev-hero {
   white-space: nowrap;
 }
 
-.aboutdev-timeline-item--without-proof.is-workflow-focused
+.aboutdev-timeline-item--without-proof:not(.is-workflow-focused)
   .aboutdev-timeline-points
+  > li:first-child,
+.aboutdev-timeline-item--without-proof .aboutdev-timeline-points
   > li.is-workflow-point-focused {
-  opacity: 1;
-}
-
-.aboutdev-timeline-item--without-proof.is-workflow-focused
-  .aboutdev-timeline-points
-  > li.is-workflow-point-focused
-  .aboutdev-workflow-point-label {
-  font-weight: 800;
+  opacity: calc(0.38 + 0.62 * var(--workflow-visibility));
 }
 
 .aboutdev-workflow-carousel {
@@ -9166,6 +9146,7 @@ section.aboutdev-hero {
   overflow-wrap: anywhere;
   padding-left: 17px;
   position: relative;
+  white-space: pre-line;
 }
 
 .productivity-hacks-list-card li::before {

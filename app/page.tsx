@@ -539,8 +539,6 @@ const workstationSpecs = [
   "MacBook Pro · 16-inch · 2023",
   "Apple M3 Pro chip",
   "36GB unified memory · 512GB\u00a0SSD",
-  "MacBook Air · 15-inch · 2025",
-  "Apple M4 chip · 16GB unified memory · 256GB\u00a0SSD",
 ];
 
 const worklogItems = [
@@ -566,22 +564,17 @@ const worklogItems = [
     tone: "purple",
     text: (
       <>
-        <strong>Primary Workstations</strong>
+        <strong>Primary Workstation</strong>
         <span className="workspace-device-list">
-          {workstationSpecs.map((spec, index) => (
-            <span
-              className={index === 3 ? "workspace-device-platform-break" : undefined}
-              key={spec}
-            >
-              {spec}
-            </span>
+          {workstationSpecs.map((spec) => (
+            <span key={spec}>{spec}</span>
           ))}
         </span>
         <span className="workspace-device-secondary-group">
           <strong>Secondary Displays &amp; Peripherals</strong>
           <span className="workspace-device-list">
-            <span>UPERFECT 23.8&quot; · 120Hz · 1080p</span>
-            <span>Dell Inspiron 24 · 23.8&quot; · 1080p</span>
+            <span>Sansui #1 · 34&quot; · 240Hz · 3440 × 1440</span>
+            <span>Sansui #2 · 34&quot; · 240Hz · 3440 × 1440</span>
             <span className="workspace-device-platform-break">
               Plugable Hub · USB-C / USB 3.0 · 60W · 7-Port
             </span>
@@ -661,9 +654,7 @@ const worklogItems = [
       <>
         <strong>Development &amp; AI</strong>
         <span className="workspace-device-list">
-          <span>VS Code</span>
-          <span>Xcode</span>
-          <span>PyCharm</span>
+          <span>VS Code · Xcode · PyCharm</span>
           <span className="workspace-device-platform-break">
             Codex · GitHub Copilot
           </span>
@@ -1231,8 +1222,8 @@ export default function Home() {
                   title="CreditKing"
                   metric="Finance UI"
                   variant="finance"
-                  screenImageSrc="/images/landing-hero-finance-framed.png"
-                  screenImageAlt="Prahl.dev portfolio portrait screenshot"
+                  screenImageSrc="/images/credit-king/log-in-screen.png"
+                  screenImageAlt="CreditKing login screen"
                 />
               </div>
             </div>

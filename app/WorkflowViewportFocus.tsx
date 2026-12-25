@@ -5,6 +5,11 @@ import { useEffect } from "react";
 const workflowCardSelector =
   "#workflow .aboutdev-timeline-item--without-proof";
 
+function getVisibility(distance: number, range: number) {
+  const progress = Math.max(0, 1 - distance / range);
+  return progress * progress * (3 - 2 * progress);
+}
+
 export function WorkflowViewportFocus() {
   useEffect(() => {
     const cards = Array.from(
@@ -17,6 +22,7 @@ export function WorkflowViewportFocus() {
 
     let frame = 0;
     let hoveredCard: HTMLElement | null = null;
+    let pointerY = 0;
     let hoveredPoint: HTMLElement | null = null;
     let scrollTarget: HTMLElement | null = null;
     let scrollReleaseTimer = 0;
@@ -45,45 +51,53 @@ export function WorkflowViewportFocus() {
       });
     };
 
-    const getViewportFocusedCard = () => {
+    const updateVisibility = () => {
       const viewportCenter = window.innerHeight / 2;
-      const measuredCards = cards.map((card) => {
+      let closestCard: HTMLElement | null = null;
+      let closestDistance = Infinity;
+      let withinWorkflow = false;
+
+      cards.forEach((card) => {
         const rect = card.getBoundingClientRect();
-        const transform = window.getComputedStyle(card).transform;
+        const style = window.getComputedStyle(card);
         const translatedY =
-          transform === "none" ? 0 : new DOMMatrixReadOnly(transform).m42;
+          style.transform === "none"
+            ? 0
+            : new DOMMatrixReadOnly(style.transform).m42;
 
-        return {
-          card,
-          rect: {
-            bottom: rect.bottom - translatedY,
-            top: rect.top - translatedY,
-          },
-        };
+        // The numbered tab sits above the card's bounding box.
+        const top = rect.top - translatedY - parseFloat(style.marginTop);
+        const bottom = rect.bottom - translatedY;
+        const center = (top + bottom) / 2;
+        const halfHeight = (bottom - top) / 2;
+        const distance = Math.abs(center - viewportCenter);
+        const scrollVisibility = getVisibility(
+          distance,
+          viewportCenter + halfHeight,
+        );
+        const hoverVisibility =
+          card === hoveredCard
+            ? getVisibility(Math.abs(center - pointerY), halfHeight)
+            : 0;
+        card.style.setProperty("--workflow-scroll", String(scrollVisibility));
+        card.style.setProperty("--workflow-hover", String(hoverVisibility));
+
+        if (top <= viewportCenter && bottom >= viewportCenter) {
+          withinWorkflow = true;
+        }
+        if (distance < closestDistance) {
+          closestCard = card;
+          closestDistance = distance;
+        }
       });
-      const firstCard = measuredCards[0];
-      const lastCard = measuredCards[measuredCards.length - 1];
 
-      if (
-        viewportCenter < firstCard.rect.top ||
-        viewportCenter > lastCard.rect.bottom
-      ) {
-        return null;
-      }
-
-      return measuredCards
-        .sort(
-          (a, b) =>
-            Math.abs((a.rect.top + a.rect.bottom) / 2 - viewportCenter) -
-            Math.abs((b.rect.top + b.rect.bottom) / 2 - viewportCenter),
-        )[0]?.card;
+      return withinWorkflow ? closestCard : null;
     };
 
     const updateFocusedCard = () => {
       frame = 0;
-      setFocusedCard(
-        scrollTarget ?? hoveredCard ?? getViewportFocusedCard() ?? null,
-      );
+      const viewportCard = updateVisibility();
+      setFocusedCard(scrollTarget ?? hoveredCard ?? viewportCard);
     };
 
     const scheduleUpdate = () => {
@@ -104,12 +118,13 @@ export function WorkflowViewportFocus() {
     };
 
     const cardListeners = cards.map((card) => {
-      const handlePointerEnter = (event: PointerEvent) => {
+      const handlePointerMove = (event: PointerEvent) => {
         if (event.pointerType === "touch") {
           return;
         }
         hoveredCard = card;
-        updateFocusedCard();
+        pointerY = event.clientY;
+        scheduleUpdate();
       };
       const handlePointerLeave = (event: PointerEvent) => {
         if (event.pointerType === "touch") {
@@ -142,11 +157,11 @@ export function WorkflowViewportFocus() {
         releaseScrollTarget();
       };
 
-      card.addEventListener("pointerenter", handlePointerEnter);
+      card.addEventListener("pointermove", handlePointerMove);
       card.addEventListener("pointerleave", handlePointerLeave);
       card.addEventListener("click", handleClick);
 
-      return { card, handleClick, handlePointerEnter, handlePointerLeave };
+      return { card, handleClick, handlePointerMove, handlePointerLeave };
     });
 
     const pointListeners = cards.flatMap((card) =>
@@ -196,11 +211,13 @@ export function WorkflowViewportFocus() {
       window.removeEventListener("scroll", releaseScrollTarget);
       resizeObserver.disconnect();
       cardListeners.forEach(
-        ({ card, handleClick, handlePointerEnter, handlePointerLeave }) => {
-          card.removeEventListener("pointerenter", handlePointerEnter);
+        ({ card, handleClick, handlePointerMove, handlePointerLeave }) => {
+          card.removeEventListener("pointermove", handlePointerMove);
           card.removeEventListener("pointerleave", handlePointerLeave);
           card.removeEventListener("click", handleClick);
           card.classList.remove("is-workflow-focused");
+          card.style.removeProperty("--workflow-scroll");
+          card.style.removeProperty("--workflow-hover");
         },
       );
       pointListeners.forEach(

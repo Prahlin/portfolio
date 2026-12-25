@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import {
-  Gauge,
   Keyboard,
+  Monitor,
   PanelsTopLeft,
   Settings2,
   Workflow,
@@ -24,18 +24,24 @@ type HackStyle = CSSProperties & {
 const productivityHacks: readonly ProductivityHack[] = [
   {
     gradient: ["#dd4bfd", "#7a1fdd", "#6816ce"],
+    icon: Monitor,
+    items: [
+      "2 ultra-wide monitors (21:9) ensure plentiful real estate for VSCode windows, Chrome tabs, QA emulators, etc.",
+      "1 central MacBook Pro workstation ensures spatial proximity during graphic design/UI work & on-the-go flexibility during remote productivity",
+    ],
+    title: "Workspace",
+  },
+  {
+    gradient: ["#ffd102", "#e8aa01", "#cb7d00"],
     icon: Keyboard,
     items: [
-      "Cmd + S = Crop & Save",
-      "Cmd + Shift + S = Print Screen",
-      "Cmd + 1 = Read Repo",
-      "Cmd + 2 = Commit Message",
-      "Cmd + 3 = Generate Worklog",
+      "Stream dock panels orchestrate distinct workspaces, including VSCode project initializations, QA device stacks, Chrome browser setups, etc",
+      "⌘1 for Inspect Repo\n⌘2 for Commit Msg\n⌘3 for Worklog Generation",
     ],
     title: "Shortcuts",
   },
   {
-    gradient: ["#ffd102", "#e8aa01", "#cb7d00"],
+    gradient: ["#01abfd", "#0071f3", "#024dd0"],
     icon: Workflow,
     items: [
       "GitHub Actions Automatically updates and deploys GitHub Repo Changes",
@@ -45,7 +51,7 @@ const productivityHacks: readonly ProductivityHack[] = [
     title: "Automation",
   },
   {
-    gradient: ["#01abfd", "#0071f3", "#024dd0"],
+    gradient: ["#ff9a24", "#ed5d07", "#cc330f"],
     icon: PanelsTopLeft,
     items: [
       "Multiple VS Code sessions ensure that multiple projects are worked on in tandem.",
@@ -55,7 +61,7 @@ const productivityHacks: readonly ProductivityHack[] = [
     title: "Multi-",
   },
   {
-    gradient: ["#ff9a24", "#ed5d07", "#cc330f"],
+    gradient: ["#33f150", "#099341", "#026946"],
     icon: Settings2,
     items: [
       "Project snapshots restore repository context at the start of every session.",
@@ -64,37 +70,21 @@ const productivityHacks: readonly ProductivityHack[] = [
     ],
     title: "System",
   },
-  {
-    gradient: ["#33f150", "#099341", "#026946"],
-    icon: Gauge,
-    items: [
-      "TypeScript checks catch structural issues before build and release.",
-      "Desktop, tablet, and phone previews expose responsive layout problems.",
-      "Cache resets and browser measurements separate stale output from source defects.",
-    ],
-    title: "Tuning",
-  },
 ] as const;
 
 const productivityHackKeywords = [
+  "2 ultra-wide monitors",
+  "1 central MacBook Pro",
+  "Stream dock",
+  "⌘1",
+  "⌘2",
+  "⌘3",
   "GitHub Actions",
   "MCPs",
   "Initialization Scripts",
 ] as const;
 
 function renderHighlightedHackText(text: string) {
-  const [shortcut, action] = text.split(" = ");
-
-  if (action) {
-    return (
-      <>
-        <strong>{shortcut}</strong>
-        {" = "}
-        {action}
-      </>
-    );
-  }
-
   const keywordPattern = new RegExp(
     `(${productivityHackKeywords.join("|")})`,
     "g",
