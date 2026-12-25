@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import type { CSSProperties } from "react";
-import { ArrowRight, Mail } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 import { LandingNavFrame } from "../../LandingNavFrame";
 import { MainNavBar } from "../../PortfolioSections";
 import { ProjectCaseStudyNav } from "../../ProjectCaseStudyNav";
 import { ProofStats } from "../../ProofStats";
+import { ContactDevButton } from "../ContactDevButton";
 import HeroProofBottomAligner from "./HeroProofBottomAligner";
 import ProductFlowSwitcher from "./ProductFlowSwitcher";
 
@@ -1137,23 +1138,7 @@ export default function AllaVostraCaseStudy() {
                     />
                   </a>
                 </div>
-                <a
-                  className="button button-primary project-contact-button"
-                  href="mailto:martin@prahlproductions.com"
-                  rel="noreferrer"
-                  target="_blank"
-                >
-                  <span className="project-contact-icon-mark" aria-hidden="true">
-                    <Mail className="project-contact-icon-stroke" size={36} />
-                    <Mail className="project-contact-icon-fill" size={36} />
-                  </span>
-                  <span
-                    className="resume-label-text project-contact-label-text"
-                    data-text="Contact Dev"
-                  >
-                    Contact Dev
-                  </span>
-                </a>
+                <ContactDevButton placement="hero" />
               </div>
             </div>
 
@@ -1567,22 +1552,7 @@ export default function AllaVostraCaseStudy() {
                 GitHub
               </span>
             </a>
-            <a
-              className="button button-primary project-contact-button"
-              href="mailto:martin@prahlproductions.com"
-            >
-              <span className="project-contact-icon-mark" aria-hidden="true">
-                <Mail className="project-contact-icon-stroke" size={36} />
-                <Mail className="project-contact-icon-fill" size={36} />
-              </span>
-              <span
-                className="resume-label-text project-contact-label-text"
-                data-text="Contact Dev"
-              >
-                Contact Dev
-              </span>
-              <ArrowRight aria-hidden size={18} />
-            </a>
+            <ContactDevButton placement="closing" />
           </div>
         </div>
       </section>

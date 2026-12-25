@@ -4,6 +4,7 @@ import { ArrowRight, Braces, Mail } from "lucide-react";
 import { LandingNavFrame } from "../../LandingNavFrame";
 import { MainNavBar } from "../../PortfolioSections";
 import { ProjectCaseStudyNav } from "../../ProjectCaseStudyNav";
+import { ProjectFigmaButton } from "../ProjectFigmaButton";
 import ExpandableFlowStacks from "./ExpandableFlowStacks";
 import ProductFlowSwitcher from "./ProductFlowSwitcher";
 
@@ -600,20 +601,10 @@ export default function CinerificCaseStudy() {
                   >
                     <ProjectGitHubMark />
                   </a>
-                  <a
-                    aria-label="Open Cinerific Figma file"
-                    className="button button-primary project-figma-button"
+                  <ProjectFigmaButton
                     href="https://www.figma.com/proto/qbpfngwBirp0WoOHSqw1TN/Cinerific?node-id=0-1&t=bTB8MTHXk17AP5PF-1"
-                    rel="noreferrer"
-                    target="_blank"
-                  >
-                    <img
-                      alt=""
-                      aria-hidden="true"
-                      className="project-figma-icon-mark"
-                      src="/images/figma-logo-official.svg"
-                    />
-                  </a>
+                    project="Cinerific"
+                  />
                   <a
                     aria-label="Open Cinerific on Google Play"
                     className="button button-primary project-play-store-button"

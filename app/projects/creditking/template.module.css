@@ -1,0 +1,133 @@
+.groupCopy,
+.action {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.action {
+  height: 56px;
+  width: 100%;
+}
+
+:global(.credit-king-case .project-figma-button) {
+  grid-column: 1 / -1;
+}
+
+.phone {
+  aspect-ratio: 1290 / 2661;
+  background: linear-gradient(135deg, #b7b8ba, #373a40 20%, #878b91 48%, #22252a 78%, #a2a5ac);
+  border: 0;
+  border-radius: 16% / 8%;
+  box-shadow:
+    0 28px 42px rgba(0, 0, 0, 0.48),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+  padding: 0;
+  position: relative;
+}
+
+.phone:global(.av-device) {
+  position: absolute;
+}
+
+.phone::before {
+  background: #080a0b;
+  border-radius: 15% / 7.5%;
+  content: "";
+  inset: 0.55% 1.1%;
+  position: absolute;
+}
+
+.phone:empty::after,
+.screen {
+  background: #020403;
+  border-radius: 13% / 6%;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+  content: "";
+  inset: 1.7% 4.1%;
+  position: absolute;
+}
+
+.screen {
+  overflow: hidden;
+}
+
+video.screen {
+  height: 96.6%;
+  object-fit: contain;
+  width: 91.8%;
+}
+
+.screen img {
+  object-fit: cover;
+  object-position: top;
+}
+
+:global(.av-device-main) .screen img {
+  object-fit: fill;
+}
+
+.proof:global(.av-showcase-proof) {
+  min-height: 112px;
+  width: 206px;
+}
+
+:global(.credit-king-case .overview-copy-panel p + p) {
+  margin-top: 1lh;
+}
+
+.overviewScreens:global(.overview-promo-strip) {
+  grid-area: releases;
+  margin-top: 0;
+}
+
+.overviewScreens figure {
+  border: 0;
+}
+
+.overviewScreens img {
+  aspect-ratio: 1216 / 2704;
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.groupCopy {
+  min-height: 160px;
+  align-self: start;
+}
+
+:global(.credit-king-case) :global(.product-flow-nav) {
+  --product-flow-accent-rgb: 111, 164, 255;
+  --product-flow-active-fill-start: #3965aa;
+  --product-flow-active-fill-end: #16386a;
+  --product-flow-inactive-text-rgb: 169, 199, 255;
+  margin-bottom: 16px;
+}
+
+:global(.credit-king-case) :global(.product-flow-subsection-button) {
+  border-color: rgba(111, 164, 255, 0.35);
+}
+
+:global(.credit-king-case) :global(.product-flow-subsection-button[aria-pressed="true"]) {
+  background: linear-gradient(#3965aa, #16386a);
+}
+
+:global(.credit-king-case) :global(.product-flow-subsection-nav ol)::before {
+  background: rgba(111, 164, 255, 0.4);
+}
+
+:global(.credit-king-case) :global(.flow-table-frame) {
+  height: auto;
+  aspect-ratio: 807.2 / 1648;
+}
+
+@media (max-width: 720px) {
+  .proof:global(.av-showcase-proof) {
+    width: auto;
+  }
+
+  .phone:global(.av-device-main) {
+    position: relative;
+  }
+}

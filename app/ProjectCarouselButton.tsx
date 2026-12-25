@@ -31,7 +31,7 @@ const strokedWhiteTextStyle = {
   textShadow: "0 0 0 #000",
 };
 
-export const projectLinks: Array<{
+const projectLinks: Array<{
   caseStudyId: string;
   category: string;
   hasWeb?: boolean;
@@ -60,7 +60,21 @@ export const projectLinks: Array<{
     name: "Cinerific",
     tone: "entertainment",
   },
+  {
+    caseStudyId: "credit-king",
+    category: "FINANCE",
+    href: "/projects/creditking",
+    mobilePlatforms: ["android", "apple"],
+    name: "CreditKing",
+    tone: "finance",
+  },
 ];
+
+export const caseStudyLinks = projectLinks.filter((project) => project.href);
+
+const heroProjects = projectLinks.filter(
+  (project) => project.caseStudyId !== "credit-king",
+);
 
 export function ProjectCtaTextSnippet({
   caseStudyId,
@@ -998,7 +1012,7 @@ function CarouselArrowMark() {
 export function ProjectCarouselButton() {
   const [activeIndex, setActiveIndex] = useState(0);
   const projectButtonRef = useRef<HTMLAnchorElement>(null);
-  const activeProject = projectLinks[activeIndex];
+  const activeProject = heroProjects[activeIndex];
   const isActiveProjectLinked = Boolean(activeProject.href);
 
   const handleArrowClick = (event: MouseEvent<HTMLAnchorElement>) => {
@@ -1008,7 +1022,7 @@ export function ProjectCarouselButton() {
 
   useEffect(() => {
     const interval = window.setInterval(() => {
-      setActiveIndex((currentIndex) => (currentIndex + 1) % projectLinks.length);
+      setActiveIndex((currentIndex) => (currentIndex + 1) % heroProjects.length);
     }, 5000);
 
     return () => window.clearInterval(interval);

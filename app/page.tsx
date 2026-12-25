@@ -1222,6 +1222,7 @@ export default function Home() {
                   title="CreditKing"
                   metric="Finance UI"
                   variant="finance"
+                  href="/projects/creditking"
                   screenImageSrc="/images/credit-king/log-in-screen.png"
                   screenImageAlt="CreditKing login screen"
                 />

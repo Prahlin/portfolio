@@ -10964,7 +10964,7 @@ section.project-hero {
   position: relative;
 }
 
-.alla-vostra-case .project-hero {
+:is(.alla-vostra-case, .credit-king-case) .project-hero {
   padding-bottom: 14px;
   padding-top: 30px;
 }
@@ -11261,6 +11261,8 @@ section.project-hero {
 
 @media (max-width: 600px) {
   .project-case-study-nav {
+    --hero-carousel-name-font-size: min(6.5vw, 33.88px);
+    --hero-carousel-category-font-size: min(3.25vw, 16.94px);
     gap: 8px;
   }
 
@@ -11269,11 +11271,6 @@ section.project-hero {
     font-size: 16px;
     gap: 7px;
     line-height: 1.05;
-  }
-
-  .project-case-study-nav-link > span {
-    max-width: 100px;
-    white-space: normal;
   }
 
   .project-case-study-nav-direction {
@@ -16260,7 +16257,7 @@ section.project-hero {
     padding-top: 48px;
   }
 
-  .alla-vostra-case > section.project-hero {
+  :is(.alla-vostra-case, .credit-king-case) > section.project-hero {
     padding-top: 24px;
   }
 
@@ -16908,7 +16905,7 @@ section.project-hero {
     width: max-content;
   }
 
-  .alla-vostra-case .av-showcase {
+  :is(.alla-vostra-case, .credit-king-case) .av-showcase {
     --av-mobile-device-width: min(62vw, 262px);
     align-items: center;
     display: flex;
@@ -16918,18 +16915,18 @@ section.project-hero {
     padding: 8px 0 18px;
   }
 
-  .alla-vostra-case .av-showcase::before {
+  :is(.alla-vostra-case, .credit-king-case) .av-showcase::before {
     inset: 0 0 38px;
   }
 
-  .alla-vostra-case .av-device-main {
+  :is(.alla-vostra-case, .credit-king-case) .av-device-main {
     margin: 0;
     max-width: 262px;
     transform-origin: center center;
     width: var(--av-mobile-device-width);
   }
 
-  .alla-vostra-case .av-showcase-proof-row {
+  :is(.alla-vostra-case, .credit-king-case) .av-showcase-proof-row {
     --av-platform-list-row-gap: var(--av-proof-row-gap);
     --av-proof-column-gap: clamp(4px, calc(25vw - 86px), 14px);
     --av-proof-content-margin-top: 8px;
@@ -16956,7 +16953,7 @@ section.project-hero {
     width: auto;
   }
 
-  .alla-vostra-case .av-showcase-proof-row .av-showcase-proof {
+  :is(.alla-vostra-case, .credit-king-case) .av-showcase-proof-row .av-showcase-proof {
     align-self: stretch;
     display: flex;
     flex-direction: column;
@@ -17680,7 +17677,7 @@ section.project-hero {
 }
 
 @media (max-width: 340px) {
-  .alla-vostra-case .av-showcase-proof-row {
+  :is(.alla-vostra-case, .credit-king-case) .av-showcase-proof-row {
     --av-proof-column-gap: 3px;
     --av-skill-item-gap: 2.5px;
 
@@ -17689,7 +17686,7 @@ section.project-hero {
     right: 4px;
   }
 
-  .alla-vostra-case .av-showcase-proof-row .av-showcase-proof {
+  :is(.alla-vostra-case, .credit-king-case) .av-showcase-proof-row .av-showcase-proof {
     padding-inline: 6px;
   }
 

@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 
 import {
   ProjectCtaTextSnippet,
-  projectLinks,
+  caseStudyLinks,
 } from "./ProjectCarouselButton";
 
 function getProjectPageHref(href: string | undefined) {
@@ -20,18 +20,18 @@ export function ProjectCaseStudyNav({
 }: {
   currentProjectId: string;
 }) {
-  const currentIndex = projectLinks.findIndex(
+  const currentIndex = caseStudyLinks.findIndex(
     (project) => project.caseStudyId === currentProjectId,
   );
 
-  if (currentIndex === -1 || projectLinks.length < 2) {
+  if (currentIndex === -1 || caseStudyLinks.length < 2) {
     return null;
   }
 
   const previousProject =
-    projectLinks[(currentIndex + 1) % projectLinks.length];
-  const nextProject =
-    projectLinks[(currentIndex - 1 + projectLinks.length) % projectLinks.length];
+    caseStudyLinks[(currentIndex + 1) % caseStudyLinks.length];
+  const nextIndex = (currentIndex - 1 + caseStudyLinks.length) % caseStudyLinks.length;
+  const nextProject = caseStudyLinks[nextIndex];
   const previousContent = (
     <>
       <ArrowLeft aria-hidden />
